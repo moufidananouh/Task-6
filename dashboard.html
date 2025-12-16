@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="assest\css\style.css" rel="stylesheet">
+    <title>DashBoard</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="control">
+                <a href="index.html">
+                <button class="back">Back To The Main Page</button>
+                </a>
+            </div>
+            <h2>DashBoard</h2>
+        </nav>
+    </header>
+    <main>
+        <section class="Add-form">
+            <!--نموذج الإضافة-->
+            <h3>Add A New Product</h3>
+                <form class="add-form" id="addForm">
+                <label for="Product_Name">Product Name:</label>
+                <input type="text" name="productName" id="Product_Name" placeholder="Type product name" required><br>
+                <label for="Price">Price:</label>
+                <input type="text" name="product-price" id="Price" placeholder="Type product price" required><br>
+                <label for="Category">Category:</label>
+                <select id="PCategory" required>
+                    <option value="">All Categories</option>
+                    <option>Shirts</option>
+                    <option>Dresses</option>
+                </select><br>
+                <label for="Product_Img">Image Url:</label>
+                <input type="text" name="product-img" id="Product_Img" placeholder="Type The Url"><br>
+                <button class="add-product">Add Product</button>
+            </form>
+        </section>
+        <!--Display Table-->
+        <section class="display-table">
+            <table class="products-table" id="Products_tb">
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Price</th>
+                        <th>Category</th>
+                        <th>Image</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="productsTableBody">
+
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+
+
+    <script src="assest\js\dashboard.js"></script> 
+</body>
+</html>

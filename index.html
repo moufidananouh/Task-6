@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="assest\css\style.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css" integrity="sha512-2bBQCjcnw658Lho4nlXJcc6WkV/UxpE/sAokbXPxQNGqmNdQrWqtw26Ns9kFF/yG792pKR1Sx8/Y1Lf1XN4GKA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Dream Closet</title>
+</head>
+<body>
+    <header>
+        <nav class="nav_bar">
+            <div class="logo">
+                <img src="assest\images\logo.png" alt="Logo Image">
+            </div>
+            <button class="control-btn" onclick="window.location.href='dashboard.html'">Go To DashBoard</button>
+        </nav>
+    </header>
+    <main>
+        <section class="form">
+            <form class="controls" action="javascript:void(0)" method="post" enctype="multipart/form-data" id="search-form">
+                <!--Search Box-->
+                <label for="search-bar">Search:</label>
+                <div class="search-container">
+                    <input type="text" id="search-bar" name="search" placeholder="Search...">
+                    <img src="assest\images\SearchIcon.png" alt="Search Icon">
+                </div>
+                <!--Category Filter-->
+                <label class="cataego" for="category_filter">Categories:</label>
+                <select id="category_filter" class="category-filt">
+                    <option value="">All Categories</option>
+                    <option>Shirts</option>
+                    <option>Dresses</option>
+                </select>
+                <label for="Price_sort" >Price Sort:</label>
+                <select id="Price_sort" class="price-sort">
+                    <option value="">Price Order</option>
+                    <option value="asc">Low First</option>
+                    <option value="desc">High First</option>
+                </select>
+            </form>
+        </section>
+        <!--Slider-->
+        <section class="slider">
+        <!-- سلايدر القمصان -->
+            <div id="Shirt-Slider" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                <!-- Slide 1 -->
+                    <div class="carousel-item active">
+                        <div class="row justify-content-center">
+                            <div class="col-4" data-price="50">
+                                <div class="card">
+                                    <img src="assest/images/blueshirt.jpg" class="card-img-top" alt="Blue Shirt">
+                                    <div class="card-body text-center">
+                                        <h5>Blue Shirt</h5>
+                                        <p>50$</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-4" data-price="40">
+                                <div class="card">
+                                    <img src="assest/images/greenshirt.jpg" class="card-img-top" alt="Green Shirt">
+                                    <div class="card-body text-center">
+                                        <h5>Green Shirt</h5>
+                                        <p>40$</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-4" data-price="35">
+                                <div class="card">
+                                    <img src="assest/images/pinkshirts.jpg" class="card-img-top" alt="Pink Shirt">
+                                    <div class="card-body text-center">
+                                        <h5>Pink Shirt</h5>
+                                        <p>35$</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 2 -->
+                    <div class="carousel-item">
+                        <div class="row justify-content-center">
+                            <div class="col-4" data-price="45">
+                                <div class="card">
+                                    <img src="assest/images/redshirt.jpg" class="card-img-top" alt="Red Shirt">
+                                    <div class="card-body text-center">
+                                        <h5>Red Shirt</h5>
+                                        <p>45$</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-4" data-price="55">
+                                <div class="card">
+                                    <img src="assest/images/whiteshirts.jpg" class="card-img-top" alt="White Shirt">
+                                    <div class="card-body text-center">
+                                        <h5>White Shirt</h5>
+                                        <p>55$</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            <!-- أزرار التحكم -->
+                <button class="carousel-control-prev" type="button" data-bs-target="#Shirt-Slider" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#Shirt-Slider" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+            <!-- سلايدر الفساتين -->
+            <div id="Dresses-Slider" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                <!-- Slide 1 -->
+                    <div class="carousel-item active">
+                        <div class="row justify-content-center">
+                            <div class="col-4" data-price="80">
+                                <div class="card">
+                                    <img src="assest/images/bluedresse.jpg" class="card-img-top" alt="Blue Dress">
+                                    <div class="card-body text-center">
+                                        <h5>Blue Dress</h5>
+                                        <p>80$</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-4" data-price="90">
+                                <div class="card">
+                                    <img src="assest/images/golddresse.jpg" class="card-img-top" alt="Gold Dress">
+                                    <div class="card-body text-center">
+                                        <h5>Gold Dress</h5>
+                                        <p>90$</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            <div class="col-4" data-price="120">
+                                <div class="card">
+                                    <img src="assest/images/greendresse.jpg" class="card-img-top" alt="Green Dress">
+                                    <div class="card-body text-center">
+                                        <h5>Green Dress</h5>
+                                        <p>120$</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 2 -->
+                    <div class="carousel-item">
+                        <div class="row justify-content-center">
+                            <div class="col-4" data-price="110">
+                                <div class="card">
+                                    <img src="assest/images/pinkdresse.jpg" class="card-img-top" alt="Pink Dress">
+                                    <div class="card-body text-center">
+                                        <h5>Pink Dress</h5>
+                                        <p>110$</p>
+                                    </div>
+                                </div>
+                            </div>
+                        <div class="col-4" data-price="95">
+                            <div class="card">
+                                <img src="assest/images/reddressse.jpg" class="card-img-top" alt="Red Dress">
+                                <div class="card-body text-center">
+                                    <h5>Red Dress</h5>
+                                    <p>95$</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- أزرار التحكم -->
+                <button class="carousel-control-prev" type="button" data-bs-target="#Dresses-Slider" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#Dresses-Slider" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+        </section>
+    </main>
+    <script src="assest\js\script.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/js/bootstrap.min.js" integrity="sha512-nKXmKvJyiGQy343jatQlzDprflyB5c+tKCzGP3Uq67v+lmzfnZUi/ZT+fc6ITZfSC5HhaBKUIvr/nTLCV+7F+Q==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+</body>
+</html>
